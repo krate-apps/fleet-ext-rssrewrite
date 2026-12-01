@@ -1,17 +1,17 @@
 {
-  "schema": 1,
+  "schema": 2,
   "extensionId": "org.fleet.rssrewrite",
   "pages": [
     {
       "id": "rules",
-      "title": "RSS Rewrite",
+      "title": "pages.rules.title",
       "route": "/ext/org.fleet.rssrewrite/rules"
     }
   ],
   "actions": [
     {
       "id": "clear-rules",
-      "label": "Clear all rules",
+      "label": "actions.clear-rules.label",
       "target": "global",
       "danger": true
     }
@@ -19,41 +19,41 @@
   "panels": [
     {
       "id": "rssurlrewrite-settings",
-      "title": "RSS Rewrite",
+      "title": "panels.rssurlrewrite-settings.title",
       "placement": "settings"
     }
   ],
   "forms": [
     {
       "id": "rssurlrewrite-rules",
-      "title": "Rewrite rules",
+      "title": "forms.rssurlrewrite-rules.title",
       "fields": [
         {
           "name": "rulesText",
-          "label": "Automation Rules",
+          "label": "forms.rssurlrewrite-rules.fields.rulesText.label",
           "kind": "textarea",
           "required": true,
-          "help": "One per line: Name|RE2 pattern|replacement|on (or off)",
+          "help": "forms.rssurlrewrite-rules.fields.rulesText.help",
           "rows": 10
         }
       ],
       "loadMethod": "ext.rssrewrite.getRules",
       "submitMethod": "ext.rssrewrite.saveRules",
-      "description": "Adjust Rewrite rules — essentials first, extras under More options."
+      "description": "forms.rssurlrewrite-rules.description"
     },
     {
       "id": "rssurlrewrite-test",
-      "title": "Test a URL",
+      "title": "forms.rssurlrewrite-test.title",
       "fields": [
         {
           "name": "url",
-          "label": "URL to rewrite",
+          "label": "forms.rssurlrewrite-test.fields.url.label",
           "kind": "text",
           "required": true,
-          "placeholder": "https://example.com/feed.xml"
+          "placeholder": "forms.rssurlrewrite-test.fields.url.placeholder"
         }
       ],
-      "description": "Adjust Test a URL — essentials first, extras under More options."
+      "description": "forms.rssurlrewrite-test.description"
     }
   ]
 }

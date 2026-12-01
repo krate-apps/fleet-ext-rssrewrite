@@ -1,0 +1,13 @@
+{
+  "actions.clear-rules.label": "Clear tous règles",
+  "forms.rssurlrewrite-rules.description": "Adjust Rewrite rules — essentials first, extras under Plus d’options.",
+  "forms.rssurlrewrite-rules.fields.rulesText.help": "One per line: Nom|RE2 pattern|replacement|on (or off)",
+  "forms.rssurlrewrite-rules.fields.rulesText.label": "Automatisation Rules",
+  "forms.rssurlrewrite-rules.title": "Rewrite règles",
+  "forms.rssurlrewrite-test.description": "Adjust Test a URL — essentials first, extras under Plus d’options.",
+  "forms.rssurlrewrite-test.fields.url.label": "URL à réécrire",
+  "forms.rssurlrewrite-test.fields.url.placeholder": "https://example.com/feed.xml",
+  "forms.rssurlrewrite-test.title": "Tester une URL",
+  "pages.rules.title": "Réécriture RSS",
+  "panels.rssurlrewrite-settings.title": "Réécriture RSS"
+}
